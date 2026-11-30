@@ -20,20 +20,33 @@ The daily management of the Data Protection Law Scholars Network is currently le
 The Management Committee coordinating the Network is composed of:
 
 
-- [Stephanie von Maltzan](https://fizweb-p.fiz-karlsruhe.de/en/bereiche/lebenslauf-und-publikationen-stephanie-von-maltzan), Research Associate, FIZ Karlsruhe
+- [Stephanie von Maltzan](https://fizweb-p.fiz-karlsruhe.de/en/bereiche/lebenslauf-und-publikationen-stephanie-von-maltzan), Research Associate, FIZ Karlsruhe; PhD Researcher, Maastricht University
 - [Nahide Basri](https://iris.ucl.ac.uk/iris/browse/profile?upi=NBASR47), PhD Candidate, University College London
-- [Spyros Syrrakos](https://www.lse.ac.uk/law/people/phd/spyros-syrrakos), PhD Researcher, London School of Economics
 - [Alicja Joanna Kucharska](https://research.tilburguniversity.edu/en/persons/alicja-joanna-kucharska/), PhD Candidate, Tilburg University
 - [Zuzanna Choinska](https://delab.uw.edu.pl/o-nas/zuzanna-choinska/) PhD Researcher, University of Warsaw
+- [Bengi Zeybek](https://www.uva.nl/en/profile/b.zeybek), PhD Candidate, University of Amsterdam
+- [Kamil Szostak](https://www.maastrichtuniversity.nl/kk-szostak), PhD Candidate, Maastricht University
+- [Marta Arisi](https://www.sciencespo.fr/ecole-droit/en/directory/arisi-marta/), PhD Candidate, SciencesPo
+- [Nissim Picard](https://www.maastrichtuniversity.nl/np-picard), PhD Candidate, Maastricht University
+- [Pablo Rodrigo Trigo Kramcsak](https://lsts.research.vub.be/pablo-trigo-kramcsak), PhD Researcher, Vrije Universiteit Brussel
+- [Zoya Yasmine](https://www.law.ox.ac.uk/people/zoya-yasmine), DPhil student, University of Oxford
+
+
+Senior Members of the Management Committee:
+
+- [Felix Bieker](https://www.fiz-karlsruhe.de/en/bereiche/lebenslauf-und-publikationen-dr-felix-bieker)
+- [Katie Nolan](https://www.tudublin.ie/explore/faculties-and-schools/arts-humanities/schools/social-sciences-law-and-education/people/academic-staff/law/dr-katherine-katie-nolan.php)
+- [Maria Magierska](https://www.maastrichtuniversity.nl/ms-magierska)
 
 Former Members of the Steering and the Management Committees:
 
-- [Olga Gkotsopoulou](https://lsts.research.vub.be/olga-gkotsopoulou), PhD Researcher, Vrije Universiteit Brussel (Management Committee, on leave), 2021-2022
-- [Thilo Gottschalk](https://www.fiz-karlsruhe.de/index.php/en/forschung/lebenslauf-und-publikationen-thilo-gottschalk), Research Associate, FIZ Karlsruhe
-- [Katherine Nolan](https://pure.ulster.ac.uk/en/persons/katherine-nolan), Professor, Ulster University
-- [Ana-Maria Hriscu](https://www.tilburguniversity.edu/staff/a-m-hriscu), PhD Researcher, Tilburg University
-- [Maria Magierska](https://me.eui.eu/maria-magierska/), PhD Researcher, European University Institute
-- [Taner Kuru](https://www.tilburguniversity.edu/staff/t-kuru), PhD Researcher, Tilburg University
-- [Alexandra Karaiskou](https://www.eui.eu/people?id=alexandra-karaiskou) PhD Candidate, European University Institute
-- [Rocco Saverino](https://lsts.research.vub.be/rocco-saverino), PhD Researcher, Vrije Universiteit Brussel
-- [Shweta Degalahal](https://research.tilburguniversity.edu/en/persons/shweta-degalahal), PhD Candidate, Tilburg University
+- Olga Gkotsopoulou
+- Thilo Gottschalk
+- Katherine Nolan
+- Ana-Maria Hriscu
+- Maria Magierska
+- Taner Kuru
+- Alexandra Karaiskou
+- Rocco Saverino
+- Shweta Degalahal
+- Spyros Syrrakos
