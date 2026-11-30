@@ -20,14 +20,13 @@ The daily management of the Data Protection Law Scholars Network is currently le
 The Management Committee coordinating the Network is composed of:
 
 
-- [Stephanie von Maltzan](https://fizweb-p.fiz-karlsruhe.de/en/bereiche/lebenslauf-und-publikationen-stephanie-von-maltzan), Research Associate, FIZ Karlsruhe; PhD Researcher, Maastricht University
+- [Stephanie von Maltzan](https://www.fiz-karlsruhe.de/en/bereiche/lebenslauf-und-publikationen-stephanie-von-maltzan), Research Associate, FIZ Karlsruhe; PhD Researcher, Maastricht University
 - [Nahide Basri](https://iris.ucl.ac.uk/iris/browse/profile?upi=NBASR47), PhD Candidate, University College London
 - [Alicja Joanna Kucharska](https://research.tilburguniversity.edu/en/persons/alicja-joanna-kucharska/), PhD Candidate, Tilburg University
 - [Zuzanna Choinska](https://delab.uw.edu.pl/o-nas/zuzanna-choinska/) PhD Researcher, University of Warsaw
 - [Bengi Zeybek](https://www.uva.nl/en/profile/b.zeybek), PhD Candidate, University of Amsterdam
 - [Kamil Szostak](https://www.maastrichtuniversity.nl/kk-szostak), PhD Candidate, Maastricht University
 - [Marta Arisi](https://www.sciencespo.fr/ecole-droit/en/directory/arisi-marta/), PhD Candidate, SciencesPo
-- [Nissim Picard](https://www.maastrichtuniversity.nl/np-picard), PhD Candidate, Maastricht University
 - [Pablo Rodrigo Trigo Kramcsak](https://lsts.research.vub.be/pablo-trigo-kramcsak), PhD Researcher, Vrije Universiteit Brussel
 - [Zoya Yasmine](https://www.law.ox.ac.uk/people/zoya-yasmine), DPhil student, University of Oxford
 
