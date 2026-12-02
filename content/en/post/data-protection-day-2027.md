@@ -9,7 +9,7 @@ description: "Data Protection Day call for papers"
 disable_share: true
 
 ---
-**Call for abstracts: Data Protection Day 2027**
+**Call for papers: Data Protection Day 2027**
 
 For Data Protection Day 2027 , DPSN invites PhD students and postdocs who are working on topics relating to the General Data Protection Regulation (GDPR) to present a ‘work in progress’ paper at its early career workshop on 3 February 2027. This is a free event which is very much aimed to support early career researchers (exceptionally also masters students) develop their unpublished work/thesis drafts and meet others who are researching similar topics. The event will also feature an opening talk from an academic on a data protection topic. 
 
