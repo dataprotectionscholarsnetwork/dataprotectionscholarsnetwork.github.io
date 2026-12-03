@@ -7,8 +7,9 @@ menu: main
 
 ---
 
- 
-Sign-up to our newsletter by sending us [a subscription email](mailto:data-protection-scholars-join@lists.uvt.nl?subject=subscribe&body=subscribe). If you do not receive back an email with instructions for the confirmation of your subscription within few minutes, please check your spam folder. For information, contact us at [dpscholars@protonmail.com](mailto:dpscholars@protonmail.com). 
+The DPSN newsletter is currently on hold, due to a technical pause. The [DPSN LinkedIn page](https://www.linkedin.com/company/data-protection-law-scholars-network-dpsn) is up-to-date, so we invite you to follow us there. 
+
+For information or questions contact us at [dpscholars@protonmail.com](mailto:dpscholars@protonmail.com). 
 
 
 
